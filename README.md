@@ -24,7 +24,7 @@ The mass_joint_long.csv file contains the following columns:
 * id, CueParty, InOut, CueLevel, PID, prior, opinion: same as above
 * issue: same as "state" above
 * know: same as "knowledge" above
-* CueIssue, Cued, recall_correct, trust, poll_trust: relevant to an experiment built into the survey*
+* CueIssue, Cued, recall_correct, trust, poll_trust: relevant to an experiment built into the survey\*
 * therm_15: feeling thermometer about the CueParty CueLevel (e.g. Democrat citizens)
  
 
@@ -33,3 +33,5 @@ The realpriors.csv file contains the following columns:
 * CueLevel, CueParty, issue: same as above
 * prop: proportion of partisans (e.g. Democrat citizens) who agree with the statement
 * rec_prop, direction: not relevant to this analysis
+
+\* this was an experiment comparing the effects of eliter and mass party cueing. in wave 2, before I asked people about their own opinions about all the issues, I gave them (false) information about the real level of partisan agreement with one of the issues. That is, for one of the issues I "corrected" the estimates they gave in wave 1; this is why those estimates are called "priors" in the datasets (i.e. participants' prior beliefs). See footnote 1 in the paper. Line 69 in the main analysis script is where we drop all issues that received a cue treatment.
